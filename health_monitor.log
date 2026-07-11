@@ -1,0 +1,26 @@
+[2026-07-10 04:44:47] [INFO] ---- Starting health check cycle ----
+[2026-07-10 04:44:48] [INFO] CPU OK: 0.0%
+[2026-07-10 04:44:48] [INFO] Memory OK: 11.8%
+[2026-07-10 04:44:48] [INFO] Disk OK: 0.2%
+[2026-07-10 04:44:48] [INFO] ---- Health check cycle complete ----
+
+[2026-07-10 04:47:25] [INFO] ---- Starting health check cycle ----
+[2026-07-10 04:47:26] [INFO] CPU OK: 0.0%
+[2026-07-10 04:47:26] [INFO] Memory OK: 11.8%
+[2026-07-10 04:47:26] [WARNING] HIGH DISK USAGE DETECTED: 0.2% (threshold 0%) — attempting auto-remediation
+[2026-07-10 04:47:26] [ACTION] AUTO-REMEDIATION: Deleted 5 old log file(s) from /tmp/sre_demo_logs
+[2026-07-10 04:47:26] [INFO] ---- Health check cycle complete ----
+
+[2026-07-10 04:57:44] [INFO] ---- Starting health check cycle ----
+[2026-07-10 04:57:45] [INFO] CPU OK: 0.1%
+[2026-07-10 04:57:45] [INFO] Memory OK: 11.9%
+[2026-07-10 04:57:45] [INFO] Disk OK: 0.2%
+[2026-07-10 04:57:45] [INFO] ---- Health check cycle complete ----
+
+[2026-07-10 05:00:00] [INFO] ---- Starting health check cycle ----
+[2026-07-10 05:00:01] [INFO] CPU OK: 0.0%
+[2026-07-10 05:00:01] [INFO] Memory OK: 11.9%
+[2026-07-10 05:00:01] [WARNING] HIGH DISK USAGE DETECTED: 0.2% (threshold 0%) — attempting auto-remediation
+[2026-07-10 05:00:01] [ACTION] AUTO-REMEDIATION: Deleted 0 old log file(s) from /tmp/sre_demo_logs
+[2026-07-10 05:00:01] [INFO] ---- Health check cycle complete ----
+
